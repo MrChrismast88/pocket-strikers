@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pocket Strikers — 5-a-side arcade soccer</title>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #0d2b18;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: system-ui, sans-serif;
+      }
+      canvas {
+        width: min(1280px, 100vw);
+        height: auto;
+        display: block;
+        background: #2f9e4f;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" width="1280" height="800"></canvas>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
